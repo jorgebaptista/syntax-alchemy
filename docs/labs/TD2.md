@@ -111,7 +111,7 @@ Testar com o programa seguinte :
 
 ```python
 x = 41
-x = x+1
+x = x + 1
 print(x)
 b = True and False
 print(b)

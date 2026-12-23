@@ -52,7 +52,7 @@ print (let f = [] in len(f + [1]) + len(f + [True]))  # OK: f is polymorphic
 
 ### 1. Type Schemes (Polymorphic Types)
 
-In [typecheck.ml](../src/typecheck.ml):
+In [typecheck.ml](../../src/typecheck.ml):
 
 ```ocaml
 (* A schema represents a potentially polymorphic type *)

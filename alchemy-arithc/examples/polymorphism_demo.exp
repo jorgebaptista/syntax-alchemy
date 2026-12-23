@@ -1,0 +1,19 @@
+# bound to ONE type
+set x = 5
+print x         # x has type int
+
+# The identity function id is polymorphic: forall a. a -> a
+print (let id = [] in len(id + [1]))         # id used as int list here
+print (let id = [] in len(id + ["hello"]))   # id used as string list here
+
+# Another example: empty list is polymorphic
+print (let empty = [] in
+        (let nums = empty + [1, 2, 3] in
+          (let strs = empty + ["a", "b"] in
+            len(nums) + len(strs))))
+
+# Let-polymorphism vs lambda-monomorphism
+# Let bindings are generalized, lambda params are not
+print (let f = [] in len(f + [1]) + len(f + [True]))
+
+print 999

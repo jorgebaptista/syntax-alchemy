@@ -1,6 +1,6 @@
 # 🧪 Labs
 
-**→ Dev guidelines: [AGENTS.md](./AGENTS.md)**
+**→ Dev guidelines: [AGENTS.md](../AGENTS.md)**
 
 ---
 

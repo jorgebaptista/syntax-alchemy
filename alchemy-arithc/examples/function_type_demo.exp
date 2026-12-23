@@ -1,0 +1,9 @@
+# Example to demonstrate function type inference
+
+def add(x, y) (
+  return x + y
+)
+
+# Call the function
+print add(2, 3)
+print add(10, 20)

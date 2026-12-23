@@ -1,6 +1,6 @@
 # 🗺️ Arith Compiler Roadmap
 
-Extending [TD1](labs/TD1.md) (base Arith) with features from [TD2](labs/TD%202.md) (Mini-Python interpreter).
+Extending [TD1](labs/TD1.md) (base Arith) with features from [TD2](labs/TD2.md) (Mini-Python interpreter).
 
 ## Phases
 

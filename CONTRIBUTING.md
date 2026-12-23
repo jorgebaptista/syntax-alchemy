@@ -35,7 +35,7 @@ opam install . --deps-only --with-test
 
 **Then:**
 
-1. Update `docs/LABS.md` with project entry
+1. Update `docs/labs/README.md` with project entry
 2. Implement in `src/`
 3. Add tests in `tests/`
 4. Update the project README
@@ -77,7 +77,7 @@ git commit -m "feat(alchemy-arithc): Add register allocation"
 ## Additional Resources
 
 - **[docs/AGENTS.md](./docs/AGENTS.md)** — Development guidelines and structure
-- **[docs/LABS.md](./docs/LABS.md)** — Project index and status
+- **[docs/labs/README.md](./docs/labs/README.md)** — Project index and status
 
 ---
 

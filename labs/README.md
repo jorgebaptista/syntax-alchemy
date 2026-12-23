@@ -7,7 +7,7 @@ Independent learning exercises from the compiler course. Each lab teaches concep
 | Lab | Topic | Description | Status |
 |-----|-------|-------------|--------|
 | [td2-mini-python](./td2-mini-python/) | Interpreter | Mini-Python interpreter with functions, loops, lists | ✅ |
-| [td3-algorithm-w](./td3-algorithm-w/) | Type Inference | Algorithm W for ML-style type inference | 🔮 |
+| [td3-algorithm-w](./td3-algorithm-w/) | Type Inference | Algorithm W for ML-style type inference | ✅ |
 | [td4-automata](./td4-automata/) | Lexer Theory | DFA construction from regular expressions | 🔮 |
 | [td5-ll1-parser](./td5-ll1-parser/) | Parser Theory | LL(1) parsing with FIRST/FOLLOW sets | 🔮 |
 | [td6-mini-turtle](./td6-mini-turtle/) | Compiler | Logo/Turtle graphics compiler | 🔮 |

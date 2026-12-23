@@ -21,7 +21,7 @@ Each experiment lives in its own `alchemy-*` directory, complete with source cod
 
 | Project | Status | Description |
 |---------|--------|-------------|
-| [alchemy-arithc](./alchemy-arithc) | ⚗️ In Progress | Arith language compiler to x86-64 assembly |
+| [alchemy-arithc](./alchemy-arithc) | ✨ Complete | Arith language compiler to x86-64 assembly, with Hindley-Milner type inference |
 
 **→ See [docs/ROADMAP.md](./docs/ROADMAP.md) for the development plan.**
 
@@ -34,10 +34,10 @@ Independent learning exercises from the compiler course:
 | Lab | Topic | Status |
 |-----|-------|--------|
 | [td2-mini-python](./labs/td2-mini-python) | Mini-Python interpreter | ✅ Complete |
-| [td3-algorithm-w](./labs/td3-algorithm-w) | Type inference | 🔮 Planned |
-| [td4-automata](./labs/td4-automata) | DFA from regex | 🔮 Planned |
-| [td5-ll1-parser](./labs/td5-ll1-parser) | LL(1) parsing | 🔮 Planned |
-| [td6-mini-turtle](./labs/td6-mini-turtle) | Turtle graphics | 🔮 Planned |
+| [td3-algorithm-w](./labs/td3-algorithm-w) | Type inference | ✅ Complete |
+| [td4-automata](./labs/td4-automata) | DFA from regex | Not started |
+| [td5-ll1-parser](./labs/td5-ll1-parser) | LL(1) parsing | Not started |
+| [td6-mini-turtle](./labs/td6-mini-turtle) | Turtle graphics | Not started |
 
 **→ See [labs/README.md](./labs/README.md) for how labs connect to the main project.**
 
@@ -46,12 +46,12 @@ Independent learning exercises from the compiler course:
 ## 🚀 Quick Start
 
 ```bash
-# Create a new alchemy
-./scripts/new-alchemy.sh alchemy-x86 "x86 compiler"
-
-# Build and test
-cd alchemy-x86
+# Requires Linux or WSL with OCaml 5.4, dune, menhir and gcc
+cd alchemy-arithc
 dune build && dune test
+
+# Compile and run an example
+./arith run examples/factorial.exp
 ```
 
 **→** See **[CONTRIBUTING.md](./CONTRIBUTING.md)** for detailed setup and workflow.
@@ -61,7 +61,8 @@ dune build && dune test
 ## 📚 Documentation
 
 - **[AGENTS.md](./docs/AGENTS.md)** — Development guidelines, structure, and philosophy
-- **[LABS.md](./docs/LABS.md)** — Project tracker and status
+- **[Project tracker](./docs/labs/README.md)** — Projects and status
+- **[Examples](./alchemy-arithc/examples/README.md)** — Arith programs and their output
 - **[CONTRIBUTING.md](./CONTRIBUTING.md)** — How to contribute
 
 ---
@@ -69,6 +70,11 @@ dune build && dune test
 ## 📜 License
 
 MIT License - See [LICENSE](./LICENSE) for details.
+
+The licence covers our own code and documentation. These belong to their authors and are included for reference:
+
+- The course handouts in [docs/labs](./docs/labs) (TD1–TD6) and [lab-assignment.md](./alchemy-arithc/docs/lab-assignment.md), and any starter code supplied with them.
+- The `X86_64` library ([x86_64.ml](./alchemy-arithc/src/x86_64.ml), [x86_64.mli](./alchemy-arithc/src/x86_64.mli)) by Jean-Christophe Filliâtre and Kim Nguyen, and its [reference](./alchemy-arithc/docs/x86-64-reference.md), translated and adapted by Simão Melo de Sousa.
 
 ---
 

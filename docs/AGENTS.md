@@ -4,7 +4,7 @@
 
 ## Current Focus: alchemy-arithc
 
-Compiler from Arith mini-language to x86-64 assembly. Based on [TD1](labs/TD1.md), extended with features from [TD2](labs/TD%202.md).
+Compiler from Arith mini-language to x86-64 assembly. Based on [TD1](labs/TD1.md), extended with features from [TD2](labs/TD2.md).
 
 **→ See [ROADMAP.md](ROADMAP.md) for phases and tasks.**
 

@@ -10,7 +10,8 @@ A simple imperative language with:
 
 - [Arithmetic](docs/features/arithmetic.md) - integers, +, -, *, /, %
 - [Variables](docs/features/variables.md) - global and local
-- [Type checking](docs/features/type-checking.md) - static inference, polymorphic let
+- [Type checking](docs/features/type-checking.md) - static inference
+- [Polymorphism](docs/features/polymorphism.md) - how polymorphic `let` works
 - [Booleans](docs/features/booleans.md) - comparisons and logical ops
 - [Strings](docs/features/strings.md) - literals, concatenation, comparisons
 - [Control flow](docs/features/control-flow.md) - if/else, while, for loops
@@ -41,7 +42,7 @@ Output: `5`
 
 Compiles to x86-64 assembly (AT&T syntax).
 
-**→ See [docs/EXAMPLES.md](docs/EXAMPLES.md) for 21 example programs!**
+**→ See [examples/README.md](examples/README.md) for the example programs and their output.**
 
 ## Build & Run
 
@@ -67,7 +68,7 @@ cd alchemy-arithc && dune build
 
 ```bash
 ./arith run tests/test_step1.exp      # compile and run
-./arith build examples/demo.exp       # compile to executable
+./arith build examples/factorial.exp  # compile to executable
 ./arith compile tests/test.exp        # compile to assembly only
 ```
 
